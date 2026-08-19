@@ -26,6 +26,14 @@ flowchart TD
 
 The point of the design is that the *judgement* is the model's, but the *market price*, the *margin-of-safety arithmetic*, and the *report structure* are the application's. That is what makes two runs comparable, and what stops an optimistic thesis from resting on a two-week-old price.
 
+## Screenshots
+
+| New Analysis | New Analysis (Vietnamese) |
+| :---: | :---: |
+| ![New Analysis](screenshots/analyse-new.png) | ![New Analysis (Vietnamese)](screenshots/analyse-new-vi.png) |
+| **Analysis Detail** | **Analysis Detail (Vietnamese)** |
+| ![Analysis Detail](screenshots/detail-analyse.png) | ![Analysis Detail (Vietnamese)](screenshots/detail-analyse-vi.png) |
+
 ## Requirements
 
 - Node.js 20.9 or newer
