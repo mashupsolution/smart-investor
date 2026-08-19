@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-destructive: var(--destructive);
+  --font-sans: var(--font-noto-sans);
+  --font-mono: var(--font-fira-code);
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --primary: #1e40af;
+  --primary-foreground: #ffffff;
+  --secondary: #e9eef6;
+  --secondary-foreground: #1e3a8a;
+  --muted: #e9eef6;
+  --muted-foreground: #526077;
+  --border: #dbeafe;
+  --input: #cbd5e1;
+  --ring: #1e40af;
+  --success: #166534;
+  --warning: #d97706;
+  --warning-foreground: #92400e;
+  --destructive: #b91c1c;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #080f1f;
+  --foreground: #f8fafc;
+  --card: #0f1a2e;
+  --card-foreground: #f8fafc;
+  --primary: #6f95ff;
+  --primary-foreground: #06102a;
+  --secondary: #182641;
+  --secondary-foreground: #dbeafe;
+  --muted: #18243a;
+  --muted-foreground: #aebbd0;
+  --border: #263955;
+  --input: #365070;
+  --ring: #7ea2ff;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --warning-foreground: #fde68a;
+  --destructive: #f87171;
+  color-scheme: dark;
+}
+
+* { border-color: var(--border); }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
+  min-width: 320px;
+}
+::selection { background: color-mix(in srgb, var(--primary) 20%, transparent); }
